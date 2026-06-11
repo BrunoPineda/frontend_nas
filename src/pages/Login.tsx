@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import toast from 'react-hot-toast';
 import { login } from '../services/api/auth.api';
-import logoImage from '../media/logo.jpg';
+import logoImage from '../media/logo-juntos.png';
 
 export const Login = () => {
   const [email, setEmail] = useState('');
@@ -137,11 +137,11 @@ export const Login = () => {
       />
       <div className="card w-full max-w-md shadow-2xl relative z-10">
         <div className="text-center mb-6">
-          <div className="flex items-center justify-center mx-auto mb-4">
-            <img 
-              src={logoImage} 
-              alt="BruCorp Tecnologi" 
-              className="w-32 h-32 object-contain"
+          <div className="flex items-center justify-center mx-auto mb-4 px-2">
+            <img
+              src={logoImage}
+              alt="Programa Juntos"
+              className="max-w-[220px] w-full h-auto object-contain"
             />
           </div>
           <h1 className="text-3xl font-bold mb-2 text-stormy-dark-blue">Iniciar Sesión</h1>
